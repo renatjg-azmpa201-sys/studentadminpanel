@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Students Admin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <h2>Admin</h2>
+        <ul>
+            <li class="active">Students</li>
+        </ul>
+    </aside>
+
+    <main class="content">
+        <header>
+            <h1>Students List</h1>
+            <a href="add.html" class="add-btn">+ Add Student</a>
+        </header>
+
+        <section class="table-card">
+            <table>
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Name</th>
+                        <th>Surname</th>
+                        <th>Father Name</th>
+                        <th>Profile Photo</th>
+                        <th>Age</th>
+                        <th>Grade</th>
+                        <th>Bio</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="studentTable">
+                </tbody>
+            </table>
+        </section>
+    </main>
+</div>
+
+<script src="student.js"></script>
+</body>
+</html>
